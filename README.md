@@ -1,5 +1,7 @@
 # Store Database – SQL Project
 
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square)
+
 A small relational database for a fictional store, written for Microsoft SQL Server, with queries for filtering, joins and aggregation.
 
 ## Schema
@@ -21,8 +23,10 @@ A small relational database for a fictional store, written for Microsoft SQL Ser
 
 ## How to run
 
-In SQL Server Management Studio run the files in order:
+Open `sql/store_database.sql` in SQL Server Management Studio and run it. It creates the `Store` database, inserts sample rows and runs the queries.
 
-1. `sql/01_schema.sql` creates the `Store` database and its tables.
-2. `sql/02_seed_data.sql` inserts sample rows (contact details are placeholders).
-3. `sql/03_queries.sql` runs the analysis queries.
+---
+
+**Mohab Ahmed** · Junior Data Analyst | Data Analysis Instructor | PL-300
+
+[LinkedIn](https://www.linkedin.com/in/mohabhigazy) · [More projects](https://github.com/Mohab209)
