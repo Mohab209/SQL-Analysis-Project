@@ -1,33 +1,28 @@
-# SQL-Analysis-Project
-# 🛒 Store Database – SQL Project
+# Store Database – SQL Project
 
-This project contains a structured SQL database for a fictional store, including customer data, product listings, order records, and detailed sales transactions.
+A small relational database for a fictional store, written for Microsoft SQL Server, with queries for filtering, joins and aggregation.
 
-## 📁 Database Structure
+## Schema
 
-The database includes the following tables:
+| Table | Key | Links to |
+| --- | --- | --- |
+| `Customers` | `CustomerID` | |
+| `Products` | `ProductID` | |
+| `Orders` | `OrderID` | `Customers` |
+| `orderDetails` | `OrderDetailID` | `Orders`, `Products` |
 
-- `Customers`: Stores customer contact information.
-- `Products`: Contains product names, categories, and prices.
-- `Orders`: Records order dates and associated customers.
-- `OrderDetails`: Tracks product quantities and unit prices per order.
+## Queries
 
-## 📌 Purpose
+- Customer contact details
+- Products priced above 100
+- Orders joined with customer names
+- Total revenue
+- Quantity sold per product
 
-The SQL queries in this project are designed to:
+## How to run
 
-- Retrieve customer contact details.
-- Filter products by price.
-- Join orders with customer information.
-- Calculate total revenue.
-- Analyze product sales performance.
+In SQL Server Management Studio run the files in order:
 
-## 🎯 Use Cases
-
-This project is ideal for:
-
-- Practicing SQL joins, aggregations, and filtering.
-- Building educational dashboards.
-- Teaching database relationships and query logic.
-
-Feel free to explore, adapt, and extend the queries in the accompanying file!
+1. `sql/01_schema.sql` creates the `Store` database and its tables.
+2. `sql/02_seed_data.sql` inserts sample rows (contact details are placeholders).
+3. `sql/03_queries.sql` runs the analysis queries.
