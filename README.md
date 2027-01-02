@@ -1,33 +1,32 @@
-# SQL-Analysis-Project
-# 🛒 Store Database – SQL Project
+# Store Database – SQL Project
 
-This project contains a structured SQL database for a fictional store, including customer data, product listings, order records, and detailed sales transactions.
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square)
 
-## 📁 Database Structure
+A small relational database for a fictional store, written for Microsoft SQL Server, with queries for filtering, joins and aggregation.
 
-The database includes the following tables:
+## Schema
 
-- `Customers`: Stores customer contact information.
-- `Products`: Contains product names, categories, and prices.
-- `Orders`: Records order dates and associated customers.
-- `OrderDetails`: Tracks product quantities and unit prices per order.
+| Table | Key | Links to |
+| --- | --- | --- |
+| `Customers` | `CustomerID` | |
+| `Products` | `ProductID` | |
+| `Orders` | `OrderID` | `Customers` |
+| `orderDetails` | `OrderDetailID` | `Orders`, `Products` |
 
-## 📌 Purpose
+## Queries
 
-The SQL queries in this project are designed to:
+- Customer contact details
+- Products priced above 100
+- Orders joined with customer names
+- Total revenue
+- Quantity sold per product
 
-- Retrieve customer contact details.
-- Filter products by price.
-- Join orders with customer information.
-- Calculate total revenue.
-- Analyze product sales performance.
+## How to run
 
-## 🎯 Use Cases
+Open `sql/store_database.sql` in SQL Server Management Studio and run it. It creates the `Store` database, inserts sample rows and runs the queries.
 
-This project is ideal for:
+---
 
-- Practicing SQL joins, aggregations, and filtering.
-- Building educational dashboards.
-- Teaching database relationships and query logic.
+**Mohab Ahmed** · Junior Data Analyst | Data Analysis Instructor | PL-300
 
-Feel free to explore, adapt, and extend the queries in the accompanying file!
+[LinkedIn](https://www.linkedin.com/in/mohabhigazy) · [More projects](https://github.com/Mohab209)
